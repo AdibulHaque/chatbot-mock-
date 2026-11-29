@@ -1,0 +1,7 @@
+{
+  "name": "Cartup Guided Self-Service Support",
+  "description": "Interactive high-fidelity guided self-service support chatbot prototype for Cartup e-commerce with tree journeys, dynamic order tracking, step-by-step guides, NFCR case logging, and controlled live agent escalation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
